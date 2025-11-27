@@ -1,0 +1,7 @@
+C:\Users\User\Downloads\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe.config
+C:\Users\User\Downloads\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.exe
+C:\Users\User\Downloads\QuanLyNhaHang\bin\Debug\QuanLyNhaHang.pdb
+C:\Users\User\Downloads\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.exe
+C:\Users\User\Downloads\QuanLyNhaHang\obj\Debug\QuanLyNhaHang.pdb

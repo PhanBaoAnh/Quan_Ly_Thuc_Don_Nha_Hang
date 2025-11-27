@@ -1,0 +1,5 @@
+﻿M01|Bò Bít Tết|Món Chính|120000|50
+M02|Salad Nga|Khai Vị|45000|30
+M03|Rượu Vang Đỏ|Đồ Uống|85000|100
+M05|Bún Bò|Món Chính|35000|100
+M06|gà rán|món chính|35000|100
